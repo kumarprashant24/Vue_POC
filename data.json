@@ -1,0 +1,46 @@
+{
+  "user": [
+    {
+      "id": 1,
+      "name": "Prince",
+      "title": "Software Engineer",
+      "img": "https://www.herzing.edu/sites/default/files/2020-09/how-to-become-software-engineer.jpg",
+      "experience": "5 year"
+    },
+    {
+      "id": 2,
+      "name": "Rahul",
+      "title": "Quality Engineer",
+      "img": "https://www.simplilearn.com/ice9/free_resources_article_thumb/Software_Engineer_Career_Path.jpg",
+      "experience": "2 year"
+    },
+    {
+      "id": 3,
+      "name": "Anil",
+      "title": "Devops Engineer",
+      "img": "https://www.betterteam.com/images/Software-Engineer-Job-Description.jpeg?crop=4:3,smart&width=1200&dpr=2",
+      "experience": "1 year"
+    },
+    {
+      "id": 4,
+      "name": "Ashish",
+      "title": "Product Manager",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0fIDjP5GlqpBS0yFcX4RSPTiUoXEkVxg2Hg&usqp=CAU",
+      "experience": "3 year"
+    },
+    {
+      "id": 5,
+      "name": "Kanika",
+      "title": "Senior Software Engineer",
+      "img": "https://uploads-ssl.webflow.com/625540b970bc1b4035617258/62c4525f9647ac03da501ca6_istockphoto-1147195672-612x612.jpeg",
+      "experience": "7 year"
+    },
+    {
+      "id": 6,
+      "name": "Ravi",
+      "title": "Senior Software Engineer",
+      "img": "https://www.herzing.edu/sites/default/files/2020-09/how-to-become-software-engineer.jpg",
+      "experience": "5 year"
+    }
+  ]
+}
